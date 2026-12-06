@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 12:37 KST",
+ "updated_at": "2026-12-06 12:11 KST",
  "count": 112,
  "failed": [],
  "tickers": [
@@ -744,42 +744,6 @@
    ]
   },
   {
-   "symbol": "KMB",
-   "name": "Kimberly-Clark",
-   "name_kr": "킴벌리클라크",
-   "tier": "king",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 109.77,
-   "ttm_dividend": 6.38,
-   "ttm_yield": 5.81,
-   "last_ex_date": "2026-12-04",
-   "last_amount": 1.28,
-   "next_ex_date": "2026-12-04",
-   "history": [
-    {
-     "ex_date": "2025-12-05",
-     "amount": 1.26
-    },
-    {
-     "ex_date": "2026-03-06",
-     "amount": 1.28
-    },
-    {
-     "ex_date": "2026-06-05",
-     "amount": 1.28
-    },
-    {
-     "ex_date": "2026-09-04",
-     "amount": 1.28
-    },
-    {
-     "ex_date": "2026-12-04",
-     "amount": 1.28
-    }
-   ]
-  },
-  {
    "symbol": "HRL",
    "name": "Hormel Foods",
    "name_kr": "호멜 푸드",
@@ -1000,42 +964,6 @@
    ]
   },
   {
-   "symbol": "PEP",
-   "name": "PepsiCo",
-   "name_kr": "펩시코",
-   "tier": "king",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 138.17,
-   "ttm_dividend": 7.286,
-   "ttm_yield": 5.27,
-   "last_ex_date": "2026-12-04",
-   "last_amount": 1.48,
-   "next_ex_date": "2026-12-04",
-   "history": [
-    {
-     "ex_date": "2025-12-05",
-     "amount": 1.423
-    },
-    {
-     "ex_date": "2026-03-06",
-     "amount": 1.423
-    },
-    {
-     "ex_date": "2026-06-05",
-     "amount": 1.48
-    },
-    {
-     "ex_date": "2026-09-04",
-     "amount": 1.48
-    },
-    {
-     "ex_date": "2026-12-04",
-     "amount": 1.48
-    }
-   ]
-  },
-  {
    "symbol": "TROW",
    "name": "T. Rowe Price",
    "name_kr": "T. 로우 프라이스",
@@ -1164,6 +1092,38 @@
    ]
   },
   {
+   "symbol": "KMB",
+   "name": "Kimberly-Clark",
+   "name_kr": "킴벌리클라크",
+   "tier": "king",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 109.77,
+   "ttm_dividend": 5.12,
+   "ttm_yield": 4.66,
+   "last_ex_date": "2026-12-04",
+   "last_amount": 1.28,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-03-06",
+     "amount": 1.28
+    },
+    {
+     "ex_date": "2026-06-05",
+     "amount": 1.28
+    },
+    {
+     "ex_date": "2026-09-04",
+     "amount": 1.28
+    },
+    {
+     "ex_date": "2026-12-04",
+     "amount": 1.28
+    }
+   ]
+  },
+  {
    "symbol": "CLX",
    "name": "Clorox",
    "name_kr": "클로록스",
@@ -1207,7 +1167,7 @@
    "ttm_yield": 4.31,
    "last_ex_date": "2026-09-21",
    "last_amount": 0.788,
-   "next_ex_date": null,
+   "next_ex_date": "2026-12-14",
    "history": [
     {
      "ex_date": "2025-12-17",
@@ -1228,38 +1188,34 @@
    ]
   },
   {
-   "symbol": "GPC",
-   "name": "Genuine Parts",
-   "name_kr": "제뉴인 파츠",
+   "symbol": "PEP",
+   "name": "PepsiCo",
+   "name_kr": "펩시코",
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 125.25,
-   "ttm_dividend": 5.282,
-   "ttm_yield": 4.22,
+   "price": 138.17,
+   "ttm_dividend": 5.863,
+   "ttm_yield": 4.24,
    "last_ex_date": "2026-12-04",
-   "last_amount": 1.063,
-   "next_ex_date": "2026-12-04",
+   "last_amount": 1.48,
+   "next_ex_date": null,
    "history": [
     {
-     "ex_date": "2025-12-05",
-     "amount": 1.03
-    },
-    {
      "ex_date": "2026-03-06",
-     "amount": 1.063
+     "amount": 1.423
     },
     {
      "ex_date": "2026-06-05",
-     "amount": 1.063
+     "amount": 1.48
     },
     {
      "ex_date": "2026-09-04",
-     "amount": 1.063
+     "amount": 1.48
     },
     {
      "ex_date": "2026-12-04",
-     "amount": 1.063
+     "amount": 1.48
     }
    ]
   },
@@ -1452,6 +1408,38 @@
     {
      "ex_date": "2026-09-30",
      "amount": 0.388
+    }
+   ]
+  },
+  {
+   "symbol": "GPC",
+   "name": "Genuine Parts",
+   "name_kr": "제뉴인 파츠",
+   "tier": "king",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 125.25,
+   "ttm_dividend": 4.252,
+   "ttm_yield": 3.39,
+   "last_ex_date": "2026-12-04",
+   "last_amount": 1.063,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-03-06",
+     "amount": 1.063
+    },
+    {
+     "ex_date": "2026-06-05",
+     "amount": 1.063
+    },
+    {
+     "ex_date": "2026-09-04",
+     "amount": 1.063
+    },
+    {
+     "ex_date": "2026-12-04",
+     "amount": 1.063
     }
    ]
   },
@@ -1692,38 +1680,6 @@
     {
      "ex_date": "2026-09-25",
      "amount": 0.72
-    }
-   ]
-  },
-  {
-   "symbol": "BF-B",
-   "name": "Brown-Forman B",
-   "name_kr": "브라운포맨 B",
-   "tier": "aristocrat",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 30.45,
-   "ttm_dividend": 0.924,
-   "ttm_yield": 3.03,
-   "last_ex_date": "2026-09-03",
-   "last_amount": 0.231,
-   "next_ex_date": "2026-12-07",
-   "history": [
-    {
-     "ex_date": "2025-12-05",
-     "amount": 0.231
-    },
-    {
-     "ex_date": "2026-03-09",
-     "amount": 0.231
-    },
-    {
-     "ex_date": "2026-06-10",
-     "amount": 0.231
-    },
-    {
-     "ex_date": "2026-09-03",
-     "amount": 0.231
     }
    ]
   },
@@ -2272,6 +2228,34 @@
    ]
   },
   {
+   "symbol": "BF-B",
+   "name": "Brown-Forman B",
+   "name_kr": "브라운포맨 B",
+   "tier": "aristocrat",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 30.45,
+   "ttm_dividend": 0.693,
+   "ttm_yield": 2.28,
+   "last_ex_date": "2026-09-03",
+   "last_amount": 0.231,
+   "next_ex_date": "2026-12-07",
+   "history": [
+    {
+     "ex_date": "2026-03-09",
+     "amount": 0.231
+    },
+    {
+     "ex_date": "2026-06-10",
+     "amount": 0.231
+    },
+    {
+     "ex_date": "2026-09-03",
+     "amount": 0.231
+    }
+   ]
+  },
+  {
    "symbol": "APD",
    "name": "Air Products & Chemicals",
    "name_kr": "에어프로덕츠",
@@ -2428,42 +2412,6 @@
     {
      "ex_date": "2026-10-30",
      "amount": 0.38
-    }
-   ]
-  },
-  {
-   "symbol": "CHRW",
-   "name": "C.H. Robinson Worldwide",
-   "name_kr": "C.H. 로빈슨",
-   "tier": "aristocrat",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 147.1,
-   "ttm_dividend": 3.16,
-   "ttm_yield": 2.15,
-   "last_ex_date": "2026-12-04",
-   "last_amount": 0.64,
-   "next_ex_date": "2026-12-04",
-   "history": [
-    {
-     "ex_date": "2025-12-05",
-     "amount": 0.63
-    },
-    {
-     "ex_date": "2026-03-06",
-     "amount": 0.63
-    },
-    {
-     "ex_date": "2026-06-05",
-     "amount": 0.63
-    },
-    {
-     "ex_date": "2026-09-04",
-     "amount": 0.63
-    },
-    {
-     "ex_date": "2026-12-04",
-     "amount": 0.64
     }
    ]
   },
@@ -2884,6 +2832,38 @@
    ]
   },
   {
+   "symbol": "CHRW",
+   "name": "C.H. Robinson Worldwide",
+   "name_kr": "C.H. 로빈슨",
+   "tier": "aristocrat",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 147.1,
+   "ttm_dividend": 2.53,
+   "ttm_yield": 1.72,
+   "last_ex_date": "2026-12-04",
+   "last_amount": 0.64,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-03-06",
+     "amount": 0.63
+    },
+    {
+     "ex_date": "2026-06-05",
+     "amount": 0.63
+    },
+    {
+     "ex_date": "2026-09-04",
+     "amount": 0.63
+    },
+    {
+     "ex_date": "2026-12-04",
+     "amount": 0.64
+    }
+   ]
+  },
+  {
    "symbol": "GD",
    "name": "General Dynamics",
    "name_kr": "제너럴 다이내믹스",
@@ -2895,7 +2875,7 @@
    "ttm_yield": 1.66,
    "last_ex_date": "2026-10-09",
    "last_amount": 1.59,
-   "next_ex_date": null,
+   "next_ex_date": "2027-01-15",
    "history": [
     {
      "ex_date": "2026-01-16",
@@ -3299,7 +3279,7 @@
    "ttm_yield": 1.01,
    "last_ex_date": "2026-09-10",
    "last_amount": 0.94,
-   "next_ex_date": null,
+   "next_ex_date": "2026-12-17",
    "history": [
     {
      "ex_date": "2025-12-17",
@@ -3523,7 +3503,7 @@
    "ttm_yield": 0.82,
    "last_ex_date": "2026-11-19",
    "last_amount": 0.98,
-   "next_ex_date": null,
+   "next_ex_date": "2027-02-18",
    "history": [
     {
      "ex_date": "2026-02-19",
