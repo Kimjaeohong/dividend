@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 12:11 KST",
+ "updated_at": "2026-12-07 12:23 KST",
  "count": 112,
  "failed": [],
  "tickers": [
@@ -723,7 +723,7 @@
    "ttm_yield": 5.81,
    "last_ex_date": "2026-10-09",
    "last_amount": 0.708,
-   "next_ex_date": null,
+   "next_ex_date": "2027-01-08",
    "history": [
     {
      "ex_date": "2026-01-12",
@@ -1663,7 +1663,7 @@
    "ttm_yield": 3.04,
    "last_ex_date": "2026-09-25",
    "last_amount": 0.72,
-   "next_ex_date": null,
+   "next_ex_date": "2026-12-23",
    "history": [
     {
      "ex_date": "2025-12-26",
@@ -3343,7 +3343,7 @@
    "ttm_yield": 0.93,
    "last_ex_date": "2026-09-15",
    "last_amount": 0.73,
-   "next_ex_date": null,
+   "next_ex_date": "2026-12-15",
    "history": [
     {
      "ex_date": "2025-12-16",
@@ -3843,7 +3843,7 @@
    "ttm_yield": 0.34,
    "last_ex_date": "2026-09-21",
    "last_amount": 0.525,
-   "next_ex_date": null,
+   "next_ex_date": "2026-12-14",
    "history": [
     {
      "ex_date": "2025-12-15",
