@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12 20:50 KST",
+ "updated_at": "2026-12-13 18:38 KST",
  "count": 112,
  "failed": [],
  "tickers": [
@@ -1860,42 +1860,6 @@
    ]
   },
   {
-   "symbol": "ADP",
-   "name": "Automatic Data Processing",
-   "name_kr": "ADP",
-   "tier": "king",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 311.3,
-   "ttm_dividend": 8.7,
-   "ttm_yield": 2.79,
-   "last_ex_date": "2026-12-11",
-   "last_amount": 1.9,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2025-12-12",
-     "amount": 1.7
-    },
-    {
-     "ex_date": "2026-03-13",
-     "amount": 1.7
-    },
-    {
-     "ex_date": "2026-06-12",
-     "amount": 1.7
-    },
-    {
-     "ex_date": "2026-09-11",
-     "amount": 1.7
-    },
-    {
-     "ex_date": "2026-12-11",
-     "amount": 1.9
-    }
-   ]
-  },
-  {
    "symbol": "SYY",
    "name": "Sysco",
    "name_kr": "시스코(식자재)",
@@ -2472,6 +2436,38 @@
    ]
   },
   {
+   "symbol": "ADP",
+   "name": "Automatic Data Processing",
+   "name_kr": "ADP",
+   "tier": "king",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 311.3,
+   "ttm_dividend": 7.0,
+   "ttm_yield": 2.25,
+   "last_ex_date": "2026-12-11",
+   "last_amount": 1.9,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-03-13",
+     "amount": 1.7
+    },
+    {
+     "ex_date": "2026-06-12",
+     "amount": 1.7
+    },
+    {
+     "ex_date": "2026-09-11",
+     "amount": 1.7
+    },
+    {
+     "ex_date": "2026-12-11",
+     "amount": 1.9
+    }
+   ]
+  },
+  {
    "symbol": "CL",
    "name": "Colgate-Palmolive",
    "name_kr": "콜게이트-팜올리브",
@@ -2515,7 +2511,7 @@
    "ttm_yield": 2.18,
    "last_ex_date": "2026-10-05",
    "last_amount": 1.463,
-   "next_ex_date": null,
+   "next_ex_date": "2027-01-05",
    "history": [
     {
      "ex_date": "2026-01-06",
@@ -2628,38 +2624,6 @@
     {
      "ex_date": "2026-11-18",
      "amount": 0.61
-    }
-   ]
-  },
-  {
-   "symbol": "ALB",
-   "name": "Albemarle",
-   "name_kr": "앨버말",
-   "tier": "aristocrat",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 78.61,
-   "ttm_dividend": 1.625,
-   "ttm_yield": 2.07,
-   "last_ex_date": "2026-09-11",
-   "last_amount": 0.41,
-   "next_ex_date": "2026-12-18",
-   "history": [
-    {
-     "ex_date": "2025-12-12",
-     "amount": 0.405
-    },
-    {
-     "ex_date": "2026-03-13",
-     "amount": 0.405
-    },
-    {
-     "ex_date": "2026-06-12",
-     "amount": 0.405
-    },
-    {
-     "ex_date": "2026-09-11",
-     "amount": 0.41
     }
    ]
   },
@@ -2980,6 +2944,34 @@
     {
      "ex_date": "2026-10-23",
      "amount": 0.27
+    }
+   ]
+  },
+  {
+   "symbol": "ALB",
+   "name": "Albemarle",
+   "name_kr": "앨버말",
+   "tier": "aristocrat",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 78.61,
+   "ttm_dividend": 1.22,
+   "ttm_yield": 1.55,
+   "last_ex_date": "2026-09-11",
+   "last_amount": 0.41,
+   "next_ex_date": "2026-12-18",
+   "history": [
+    {
+     "ex_date": "2026-03-13",
+     "amount": 0.405
+    },
+    {
+     "ex_date": "2026-06-12",
+     "amount": 0.405
+    },
+    {
+     "ex_date": "2026-09-11",
+     "amount": 0.41
     }
    ]
   },
@@ -3388,42 +3380,6 @@
    ]
   },
   {
-   "symbol": "WMT",
-   "name": "Walmart",
-   "name_kr": "월마트",
-   "tier": "king",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 124.17,
-   "ttm_dividend": 1.227,
-   "ttm_yield": 0.99,
-   "last_ex_date": "2026-12-11",
-   "last_amount": 0.248,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2025-12-12",
-     "amount": 0.235
-    },
-    {
-     "ex_date": "2026-03-20",
-     "amount": 0.248
-    },
-    {
-     "ex_date": "2026-05-08",
-     "amount": 0.248
-    },
-    {
-     "ex_date": "2026-08-21",
-     "amount": 0.248
-    },
-    {
-     "ex_date": "2026-12-11",
-     "amount": 0.248
-    }
-   ]
-  },
-  {
    "symbol": "ECL",
    "name": "Ecolab",
    "name_kr": "에코랩",
@@ -3668,6 +3624,38 @@
     {
      "ex_date": "2026-12-01",
      "amount": 0.81
+    }
+   ]
+  },
+  {
+   "symbol": "WMT",
+   "name": "Walmart",
+   "name_kr": "월마트",
+   "tier": "king",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 124.17,
+   "ttm_dividend": 0.992,
+   "ttm_yield": 0.8,
+   "last_ex_date": "2026-12-11",
+   "last_amount": 0.248,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-03-20",
+     "amount": 0.248
+    },
+    {
+     "ex_date": "2026-05-08",
+     "amount": 0.248
+    },
+    {
+     "ex_date": "2026-08-21",
+     "amount": 0.248
+    },
+    {
+     "ex_date": "2026-12-11",
+     "amount": 0.248
     }
    ]
   },
