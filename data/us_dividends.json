@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 10:12 KST",
+ "updated_at": "2026-12-22 12:18 KST",
  "count": 112,
  "failed": [],
  "tickers": [
@@ -10,9 +10,9 @@
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 7.94,
+   "price": 8.15,
    "ttm_dividend": 1.44,
-   "ttm_yield": 18.14,
+   "ttm_yield": 17.67,
    "last_ex_date": "2026-11-30",
    "last_amount": 0.12,
    "next_ex_date": "2026-12-31",
@@ -68,15 +68,151 @@
    ]
   },
   {
+   "symbol": "QYLD",
+   "name": "Global X Nasdaq 100 Covered Call",
+   "name_kr": "글로벌X 나스닥100 커버드콜",
+   "tier": null,
+   "frequency": "monthly",
+   "frequency_kr": "월배당",
+   "price": 17.0,
+   "ttm_dividend": 2.3,
+   "ttm_yield": 13.53,
+   "last_ex_date": "2026-12-21",
+   "last_amount": 0.171,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2025-12-22",
+     "amount": 0.178
+    },
+    {
+     "ex_date": "2026-01-20",
+     "amount": 0.179
+    },
+    {
+     "ex_date": "2026-02-23",
+     "amount": 0.177
+    },
+    {
+     "ex_date": "2026-03-23",
+     "amount": 0.172
+    },
+    {
+     "ex_date": "2026-04-20",
+     "amount": 0.179
+    },
+    {
+     "ex_date": "2026-05-18",
+     "amount": 0.179
+    },
+    {
+     "ex_date": "2026-06-22",
+     "amount": 0.185
+    },
+    {
+     "ex_date": "2026-07-20",
+     "amount": 0.178
+    },
+    {
+     "ex_date": "2026-08-24",
+     "amount": 0.183
+    },
+    {
+     "ex_date": "2026-09-21",
+     "amount": 0.177
+    },
+    {
+     "ex_date": "2026-10-19",
+     "amount": 0.183
+    },
+    {
+     "ex_date": "2026-11-23",
+     "amount": 0.159
+    },
+    {
+     "ex_date": "2026-12-21",
+     "amount": 0.171
+    }
+   ]
+  },
+  {
+   "symbol": "RYLD",
+   "name": "Global X Russell 2000 Covered Call",
+   "name_kr": "글로벌X 러셀2000 커버드콜",
+   "tier": null,
+   "frequency": "monthly",
+   "frequency_kr": "월배당",
+   "price": 15.24,
+   "ttm_dividend": 2.004,
+   "ttm_yield": 13.15,
+   "last_ex_date": "2026-12-21",
+   "last_amount": 0.143,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2025-12-22",
+     "amount": 0.155
+    },
+    {
+     "ex_date": "2026-01-20",
+     "amount": 0.157
+    },
+    {
+     "ex_date": "2026-02-23",
+     "amount": 0.158
+    },
+    {
+     "ex_date": "2026-03-23",
+     "amount": 0.148
+    },
+    {
+     "ex_date": "2026-04-20",
+     "amount": 0.157
+    },
+    {
+     "ex_date": "2026-05-18",
+     "amount": 0.157
+    },
+    {
+     "ex_date": "2026-06-22",
+     "amount": 0.162
+    },
+    {
+     "ex_date": "2026-07-20",
+     "amount": 0.161
+    },
+    {
+     "ex_date": "2026-08-24",
+     "amount": 0.165
+    },
+    {
+     "ex_date": "2026-09-21",
+     "amount": 0.148
+    },
+    {
+     "ex_date": "2026-10-19",
+     "amount": 0.148
+    },
+    {
+     "ex_date": "2026-11-23",
+     "amount": 0.145
+    },
+    {
+     "ex_date": "2026-12-21",
+     "amount": 0.143
+    }
+   ]
+  },
+  {
    "symbol": "JEPQ",
    "name": "JPMorgan Nasdaq Equity Premium",
    "name_kr": "JP모건 나스닥 프리미엄 인컴",
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 55.09,
+   "price": 55.3,
    "ttm_dividend": 7.037,
-   "ttm_yield": 12.77,
+   "ttm_yield": 12.73,
    "last_ex_date": "2026-12-01",
    "last_amount": 0.64,
    "next_ex_date": null,
@@ -132,194 +268,70 @@
    ]
   },
   {
-   "symbol": "QYLD",
-   "name": "Global X Nasdaq 100 Covered Call",
-   "name_kr": "글로벌X 나스닥100 커버드콜",
+   "symbol": "XYLD",
+   "name": "Global X S&P 500 Covered Call",
+   "name_kr": "글로벌X S&P500 커버드콜",
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 17.12,
-   "ttm_dividend": 2.129,
-   "ttm_yield": 12.44,
-   "last_ex_date": "2026-11-23",
-   "last_amount": 0.159,
+   "price": 39.68,
+   "ttm_dividend": 4.607,
+   "ttm_yield": 11.61,
+   "last_ex_date": "2026-12-21",
+   "last_amount": 0.391,
    "next_ex_date": null,
    "history": [
     {
      "ex_date": "2025-12-22",
-     "amount": 0.178
+     "amount": 0.325
     },
     {
      "ex_date": "2026-01-20",
-     "amount": 0.179
+     "amount": 0.36
     },
     {
      "ex_date": "2026-02-23",
-     "amount": 0.177
+     "amount": 0.341
     },
     {
      "ex_date": "2026-03-23",
-     "amount": 0.172
+     "amount": 0.391
     },
     {
      "ex_date": "2026-04-20",
-     "amount": 0.179
+     "amount": 0.352
     },
     {
      "ex_date": "2026-05-18",
-     "amount": 0.179
+     "amount": 0.401
     },
     {
      "ex_date": "2026-06-22",
-     "amount": 0.185
+     "amount": 0.34
     },
     {
      "ex_date": "2026-07-20",
-     "amount": 0.178
+     "amount": 0.409
     },
     {
      "ex_date": "2026-08-24",
-     "amount": 0.183
+     "amount": 0.311
     },
     {
      "ex_date": "2026-09-21",
-     "amount": 0.177
+     "amount": 0.296
     },
     {
      "ex_date": "2026-10-19",
-     "amount": 0.183
+     "amount": 0.314
     },
     {
      "ex_date": "2026-11-23",
-     "amount": 0.159
-    }
-   ]
-  },
-  {
-   "symbol": "RYLD",
-   "name": "Global X Russell 2000 Covered Call",
-   "name_kr": "글로벌X 러셀2000 커버드콜",
-   "tier": null,
-   "frequency": "monthly",
-   "frequency_kr": "월배당",
-   "price": 15.32,
-   "ttm_dividend": 1.861,
-   "ttm_yield": 12.15,
-   "last_ex_date": "2026-11-23",
-   "last_amount": 0.145,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2025-12-22",
-     "amount": 0.155
+     "amount": 0.376
     },
     {
-     "ex_date": "2026-01-20",
-     "amount": 0.157
-    },
-    {
-     "ex_date": "2026-02-23",
-     "amount": 0.158
-    },
-    {
-     "ex_date": "2026-03-23",
-     "amount": 0.148
-    },
-    {
-     "ex_date": "2026-04-20",
-     "amount": 0.157
-    },
-    {
-     "ex_date": "2026-05-18",
-     "amount": 0.157
-    },
-    {
-     "ex_date": "2026-06-22",
-     "amount": 0.162
-    },
-    {
-     "ex_date": "2026-07-20",
-     "amount": 0.161
-    },
-    {
-     "ex_date": "2026-08-24",
-     "amount": 0.165
-    },
-    {
-     "ex_date": "2026-09-21",
-     "amount": 0.148
-    },
-    {
-     "ex_date": "2026-10-19",
-     "amount": 0.148
-    },
-    {
-     "ex_date": "2026-11-23",
-     "amount": 0.145
-    }
-   ]
-  },
-  {
-   "symbol": "SDIV",
-   "name": "Global X SuperDividend",
-   "name_kr": "글로벌X 슈퍼디비던드",
-   "tier": null,
-   "frequency": "monthly",
-   "frequency_kr": "월배당",
-   "price": 20.31,
-   "ttm_dividend": 2.23,
-   "ttm_yield": 10.98,
-   "last_ex_date": "2026-12-03",
-   "last_amount": 0.19,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2025-12-30",
-     "amount": 0.19
-    },
-    {
-     "ex_date": "2026-02-04",
-     "amount": 0.19
-    },
-    {
-     "ex_date": "2026-03-04",
-     "amount": 0.197
-    },
-    {
-     "ex_date": "2026-04-06",
-     "amount": 0.19
-    },
-    {
-     "ex_date": "2026-05-05",
-     "amount": 0.18
-    },
-    {
-     "ex_date": "2026-06-03",
-     "amount": 0.18
-    },
-    {
-     "ex_date": "2026-07-06",
-     "amount": 0.18
-    },
-    {
-     "ex_date": "2026-08-05",
-     "amount": 0.18
-    },
-    {
-     "ex_date": "2026-09-03",
-     "amount": 0.18
-    },
-    {
-     "ex_date": "2026-10-05",
-     "amount": 0.18
-    },
-    {
-     "ex_date": "2026-11-04",
-     "amount": 0.193
-    },
-    {
-     "ex_date": "2026-12-03",
-     "amount": 0.19
+     "ex_date": "2026-12-21",
+     "amount": 0.391
     }
    ]
   },
@@ -330,9 +342,9 @@
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 20.78,
+   "price": 20.7,
    "ttm_dividend": 2.265,
-   "ttm_yield": 10.9,
+   "ttm_yield": 10.94,
    "last_ex_date": "2026-12-02",
    "last_amount": 0.19,
    "next_ex_date": null,
@@ -388,66 +400,66 @@
    ]
   },
   {
-   "symbol": "XYLD",
-   "name": "Global X S&P 500 Covered Call",
-   "name_kr": "글로벌X S&P500 커버드콜",
+   "symbol": "SDIV",
+   "name": "Global X SuperDividend",
+   "name_kr": "글로벌X 슈퍼디비던드",
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 39.82,
-   "ttm_dividend": 4.216,
-   "ttm_yield": 10.59,
-   "last_ex_date": "2026-11-23",
-   "last_amount": 0.376,
+   "price": 20.58,
+   "ttm_dividend": 2.23,
+   "ttm_yield": 10.84,
+   "last_ex_date": "2026-12-03",
+   "last_amount": 0.19,
    "next_ex_date": null,
    "history": [
     {
-     "ex_date": "2025-12-22",
-     "amount": 0.325
+     "ex_date": "2025-12-30",
+     "amount": 0.19
     },
     {
-     "ex_date": "2026-01-20",
-     "amount": 0.36
+     "ex_date": "2026-02-04",
+     "amount": 0.19
     },
     {
-     "ex_date": "2026-02-23",
-     "amount": 0.341
+     "ex_date": "2026-03-04",
+     "amount": 0.197
     },
     {
-     "ex_date": "2026-03-23",
-     "amount": 0.391
+     "ex_date": "2026-04-06",
+     "amount": 0.19
     },
     {
-     "ex_date": "2026-04-20",
-     "amount": 0.352
+     "ex_date": "2026-05-05",
+     "amount": 0.18
     },
     {
-     "ex_date": "2026-05-18",
-     "amount": 0.401
+     "ex_date": "2026-06-03",
+     "amount": 0.18
     },
     {
-     "ex_date": "2026-06-22",
-     "amount": 0.34
+     "ex_date": "2026-07-06",
+     "amount": 0.18
     },
     {
-     "ex_date": "2026-07-20",
-     "amount": 0.409
+     "ex_date": "2026-08-05",
+     "amount": 0.18
     },
     {
-     "ex_date": "2026-08-24",
-     "amount": 0.311
+     "ex_date": "2026-09-03",
+     "amount": 0.18
     },
     {
-     "ex_date": "2026-09-21",
-     "amount": 0.296
+     "ex_date": "2026-10-05",
+     "amount": 0.18
     },
     {
-     "ex_date": "2026-10-19",
-     "amount": 0.314
+     "ex_date": "2026-11-04",
+     "amount": 0.193
     },
     {
-     "ex_date": "2026-11-23",
-     "amount": 0.376
+     "ex_date": "2026-12-03",
+     "amount": 0.19
     }
    ]
   },
@@ -458,9 +470,9 @@
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 56.24,
+   "price": 56.41,
    "ttm_dividend": 4.602,
-   "ttm_yield": 8.18,
+   "ttm_yield": 8.16,
    "last_ex_date": "2026-12-01",
    "last_amount": 0.409,
    "next_ex_date": null,
@@ -522,9 +534,9 @@
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 57.45,
+   "price": 58.4,
    "ttm_dividend": 4.65,
-   "ttm_yield": 8.09,
+   "ttm_yield": 7.96,
    "last_ex_date": "2026-12-18",
    "last_amount": 0.3,
    "next_ex_date": "2027-01-08",
@@ -606,9 +618,9 @@
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 44.54,
+   "price": 44.78,
    "ttm_dividend": 2.993,
-   "ttm_yield": 6.72,
+   "ttm_yield": 6.68,
    "last_ex_date": "2026-11-27",
    "last_amount": 0.181,
    "next_ex_date": null,
@@ -670,9 +682,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 40.55,
+   "price": 40.6,
    "ttm_dividend": 2.61,
-   "ttm_yield": 6.44,
+   "ttm_yield": 6.43,
    "last_ex_date": "2026-11-25",
    "last_amount": 0.66,
    "next_ex_date": null,
@@ -702,9 +714,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 18.31,
+   "price": 18.41,
    "ttm_dividend": 1.172,
-   "ttm_yield": 6.4,
+   "ttm_yield": 6.37,
    "last_ex_date": "2026-10-13",
    "last_amount": 0.293,
    "next_ex_date": "2027-01-11",
@@ -734,9 +746,9 @@
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 27.37,
+   "price": 27.48,
    "ttm_dividend": 1.748,
-   "ttm_yield": 6.39,
+   "ttm_yield": 6.36,
    "last_ex_date": "2026-12-18",
    "last_amount": 0.167,
    "next_ex_date": null,
@@ -798,9 +810,9 @@
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 58.41,
+   "price": 58.8,
    "ttm_dividend": 3.675,
-   "ttm_yield": 6.29,
+   "ttm_yield": 6.25,
    "last_ex_date": "2026-11-30",
    "last_amount": 0.31,
    "next_ex_date": "2026-12-31",
@@ -856,15 +868,51 @@
    ]
   },
   {
+   "symbol": "SPYD",
+   "name": "SPDR S&P 500 High Dividend",
+   "name_kr": "SPDR 고배당",
+   "tier": null,
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 46.69,
+   "ttm_dividend": 2.715,
+   "ttm_yield": 5.81,
+   "last_ex_date": "2026-12-21",
+   "last_amount": 0.655,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2025-12-22",
+     "amount": 0.549
+    },
+    {
+     "ex_date": "2026-03-23",
+     "amount": 0.45
+    },
+    {
+     "ex_date": "2026-06-22",
+     "amount": 0.543
+    },
+    {
+     "ex_date": "2026-09-21",
+     "amount": 0.518
+    },
+    {
+     "ex_date": "2026-12-21",
+     "amount": 0.655
+    }
+   ]
+  },
+  {
    "symbol": "MO",
    "name": "Altria",
    "name_kr": "알트리아",
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 76.39,
+   "price": 75.8,
    "ttm_dividend": 4.29,
-   "ttm_yield": 5.62,
+   "ttm_yield": 5.66,
    "last_ex_date": "2026-09-15",
    "last_amount": 1.11,
    "next_ex_date": "2026-12-28",
@@ -894,9 +942,9 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 50.11,
+   "price": 50.18,
    "ttm_dividend": 2.814,
-   "ttm_yield": 5.62,
+   "ttm_yield": 5.61,
    "last_ex_date": "2026-10-09",
    "last_amount": 0.708,
    "next_ex_date": "2027-01-08",
@@ -926,9 +974,9 @@
    "tier": "aristocrat",
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 58.14,
+   "price": 58.23,
    "ttm_dividend": 3.254,
-   "ttm_yield": 5.6,
+   "ttm_yield": 5.59,
    "last_ex_date": "2026-11-30",
    "last_amount": 0.274,
    "next_ex_date": "2026-12-31",
@@ -990,9 +1038,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 94.13,
+   "price": 94.02,
    "ttm_dividend": 5.2,
-   "ttm_yield": 5.52,
+   "ttm_yield": 5.53,
    "last_ex_date": "2026-12-16",
    "last_amount": 1.3,
    "next_ex_date": null,
@@ -1016,49 +1064,17 @@
    ]
   },
   {
-   "symbol": "KMB",
-   "name": "Kimberly-Clark",
-   "name_kr": "킴벌리클라크",
-   "tier": "king",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 102.83,
-   "ttm_dividend": 5.12,
-   "ttm_yield": 4.98,
-   "last_ex_date": "2026-12-04",
-   "last_amount": 1.28,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2026-03-06",
-     "amount": 1.28
-    },
-    {
-     "ex_date": "2026-06-05",
-     "amount": 1.28
-    },
-    {
-     "ex_date": "2026-09-04",
-     "amount": 1.28
-    },
-    {
-     "ex_date": "2026-12-04",
-     "amount": 1.28
-    }
-   ]
-  },
-  {
    "symbol": "SPHD",
    "name": "Invesco S&P 500 High Div Low Vol",
    "name_kr": "인베스코 고배당 저변동성",
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 50.52,
-   "ttm_dividend": 2.485,
-   "ttm_yield": 4.92,
-   "last_ex_date": "2026-11-23",
-   "last_amount": 0.194,
+   "price": 50.32,
+   "ttm_dividend": 2.667,
+   "ttm_yield": 5.3,
+   "last_ex_date": "2026-12-21",
+   "last_amount": 0.182,
    "next_ex_date": null,
    "history": [
     {
@@ -1108,38 +1124,42 @@
     {
      "ex_date": "2026-11-23",
      "amount": 0.194
+    },
+    {
+     "ex_date": "2026-12-21",
+     "amount": 0.182
     }
    ]
   },
   {
-   "symbol": "T",
-   "name": "AT&T",
-   "name_kr": "AT&T",
-   "tier": null,
+   "symbol": "KMB",
+   "name": "Kimberly-Clark",
+   "name_kr": "킴벌리클라크",
+   "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 23.62,
-   "ttm_dividend": 1.112,
-   "ttm_yield": 4.71,
-   "last_ex_date": "2026-10-09",
-   "last_amount": 0.278,
-   "next_ex_date": "2027-01-11",
+   "price": 102.59,
+   "ttm_dividend": 5.12,
+   "ttm_yield": 4.99,
+   "last_ex_date": "2026-12-04",
+   "last_amount": 1.28,
+   "next_ex_date": null,
    "history": [
     {
-     "ex_date": "2026-01-12",
-     "amount": 0.278
+     "ex_date": "2026-03-06",
+     "amount": 1.28
     },
     {
-     "ex_date": "2026-04-10",
-     "amount": 0.278
+     "ex_date": "2026-06-05",
+     "amount": 1.28
     },
     {
-     "ex_date": "2026-07-10",
-     "amount": 0.278
+     "ex_date": "2026-09-04",
+     "amount": 1.28
     },
     {
-     "ex_date": "2026-10-09",
-     "amount": 0.278
+     "ex_date": "2026-12-04",
+     "amount": 1.28
     }
    ]
   },
@@ -1150,9 +1170,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 109.17,
+   "price": 104.45,
    "ttm_dividend": 4.98,
-   "ttm_yield": 4.56,
+   "ttm_yield": 4.77,
    "last_ex_date": "2026-10-28",
    "last_amount": 1.25,
    "next_ex_date": "2027-01-27",
@@ -1176,15 +1196,47 @@
    ]
   },
   {
+   "symbol": "T",
+   "name": "AT&T",
+   "name_kr": "AT&T",
+   "tier": null,
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 23.57,
+   "ttm_dividend": 1.112,
+   "ttm_yield": 4.72,
+   "last_ex_date": "2026-10-09",
+   "last_amount": 0.278,
+   "next_ex_date": "2027-01-11",
+   "history": [
+    {
+     "ex_date": "2026-01-12",
+     "amount": 0.278
+    },
+    {
+     "ex_date": "2026-04-10",
+     "amount": 0.278
+    },
+    {
+     "ex_date": "2026-07-10",
+     "amount": 0.278
+    },
+    {
+     "ex_date": "2026-10-09",
+     "amount": 0.278
+    }
+   ]
+  },
+  {
    "symbol": "ES",
    "name": "Eversource Energy",
    "name_kr": "에버소스 에너지",
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 69.81,
+   "price": 68.85,
    "ttm_dividend": 3.152,
-   "ttm_yield": 4.52,
+   "ttm_yield": 4.58,
    "last_ex_date": "2026-12-14",
    "last_amount": 0.788,
    "next_ex_date": null,
@@ -1208,79 +1260,15 @@
    ]
   },
   {
-   "symbol": "SPYD",
-   "name": "SPDR S&P 500 High Dividend",
-   "name_kr": "SPDR 고배당",
-   "tier": null,
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 47.4,
-   "ttm_dividend": 2.06,
-   "ttm_yield": 4.35,
-   "last_ex_date": "2026-09-21",
-   "last_amount": 0.518,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2025-12-22",
-     "amount": 0.549
-    },
-    {
-     "ex_date": "2026-03-23",
-     "amount": 0.45
-    },
-    {
-     "ex_date": "2026-06-22",
-     "amount": 0.543
-    },
-    {
-     "ex_date": "2026-09-21",
-     "amount": 0.518
-    }
-   ]
-  },
-  {
-   "symbol": "BEN",
-   "name": "Franklin Resources",
-   "name_kr": "프랭클린 리소시스",
-   "tier": "aristocrat",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 31.12,
-   "ttm_dividend": 1.32,
-   "ttm_yield": 4.24,
-   "last_ex_date": "2026-09-30",
-   "last_amount": 0.33,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2025-12-30",
-     "amount": 0.33
-    },
-    {
-     "ex_date": "2026-03-31",
-     "amount": 0.33
-    },
-    {
-     "ex_date": "2026-06-29",
-     "amount": 0.33
-    },
-    {
-     "ex_date": "2026-09-30",
-     "amount": 0.33
-    }
-   ]
-  },
-  {
    "symbol": "PEP",
    "name": "PepsiCo",
    "name_kr": "펩시코",
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 139.37,
+   "price": 136.83,
    "ttm_dividend": 5.863,
-   "ttm_yield": 4.21,
+   "ttm_yield": 4.28,
    "last_ex_date": "2026-12-04",
    "last_amount": 1.48,
    "next_ex_date": null,
@@ -1304,15 +1292,47 @@
    ]
   },
   {
+   "symbol": "BEN",
+   "name": "Franklin Resources",
+   "name_kr": "프랭클린 리소시스",
+   "tier": "aristocrat",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 30.92,
+   "ttm_dividend": 1.32,
+   "ttm_yield": 4.27,
+   "last_ex_date": "2026-09-30",
+   "last_amount": 0.33,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2025-12-30",
+     "amount": 0.33
+    },
+    {
+     "ex_date": "2026-03-31",
+     "amount": 0.33
+    },
+    {
+     "ex_date": "2026-06-29",
+     "amount": 0.33
+    },
+    {
+     "ex_date": "2026-09-30",
+     "amount": 0.33
+    }
+   ]
+  },
+  {
    "symbol": "FRT",
    "name": "Federal Realty Investment Trust",
    "name_kr": "페더럴 리얼티",
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 108.85,
+   "price": 108.1,
    "ttm_dividend": 4.55,
-   "ttm_yield": 4.18,
+   "ttm_yield": 4.21,
    "last_ex_date": "2026-10-01",
    "last_amount": 1.16,
    "next_ex_date": "2027-01-04",
@@ -1342,9 +1362,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 47.18,
+   "price": 45.56,
    "ttm_dividend": 1.92,
-   "ttm_yield": 4.07,
+   "ttm_yield": 4.21,
    "last_ex_date": "2026-10-13",
    "last_amount": 0.48,
    "next_ex_date": "2026-12-28",
@@ -1368,47 +1388,15 @@
    ]
   },
   {
-   "symbol": "DVY",
-   "name": "iShares Select Dividend",
-   "name_kr": "아이셰어즈 셀렉트 디비던드",
-   "tier": null,
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 149.84,
-   "ttm_dividend": 5.717,
-   "ttm_yield": 3.82,
-   "last_ex_date": "2026-12-15",
-   "last_amount": 1.992,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2026-03-17",
-     "amount": 1.149
-    },
-    {
-     "ex_date": "2026-06-15",
-     "amount": 1.247
-    },
-    {
-     "ex_date": "2026-09-15",
-     "amount": 1.329
-    },
-    {
-     "ex_date": "2026-12-15",
-     "amount": 1.992
-    }
-   ]
-  },
-  {
    "symbol": "ESS",
    "name": "Essex Property Trust",
    "name_kr": "에식스 프로퍼티",
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 270.35,
+   "price": 271.48,
    "ttm_dividend": 10.34,
-   "ttm_yield": 3.82,
+   "ttm_yield": 3.81,
    "last_ex_date": "2026-09-30",
    "last_amount": 2.59,
    "next_ex_date": "2027-01-04",
@@ -1432,15 +1420,47 @@
    ]
   },
   {
+   "symbol": "DVY",
+   "name": "iShares Select Dividend",
+   "name_kr": "아이셰어즈 셀렉트 디비던드",
+   "tier": null,
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 150.29,
+   "ttm_dividend": 5.717,
+   "ttm_yield": 3.8,
+   "last_ex_date": "2026-12-15",
+   "last_amount": 1.992,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-03-17",
+     "amount": 1.149
+    },
+    {
+     "ex_date": "2026-06-15",
+     "amount": 1.247
+    },
+    {
+     "ex_date": "2026-09-15",
+     "amount": 1.329
+    },
+    {
+     "ex_date": "2026-12-15",
+     "amount": 1.992
+    }
+   ]
+  },
+  {
    "symbol": "GPC",
    "name": "Genuine Parts",
    "name_kr": "제뉴인 파츠",
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 115.2,
+   "price": 116.81,
    "ttm_dividend": 4.252,
-   "ttm_yield": 3.69,
+   "ttm_yield": 3.64,
    "last_ex_date": "2026-12-04",
    "last_amount": 1.063,
    "next_ex_date": null,
@@ -1464,15 +1484,47 @@
    ]
   },
   {
+   "symbol": "SJM",
+   "name": "J.M. Smucker",
+   "name_kr": "J.M. 스머커",
+   "tier": "aristocrat",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 124.48,
+   "ttm_dividend": 4.44,
+   "ttm_yield": 3.57,
+   "last_ex_date": "2026-11-13",
+   "last_amount": 1.12,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-02-13",
+     "amount": 1.1
+    },
+    {
+     "ex_date": "2026-05-15",
+     "amount": 1.1
+    },
+    {
+     "ex_date": "2026-08-14",
+     "amount": 1.12
+    },
+    {
+     "ex_date": "2026-11-13",
+     "amount": 1.12
+    }
+   ]
+  },
+  {
    "symbol": "STAG",
    "name": "STAG Industrial",
    "name_kr": "스태그 인더스트리얼",
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 36.22,
+   "price": 36.66,
    "ttm_dividend": 1.288,
-   "ttm_yield": 3.56,
+   "ttm_yield": 3.51,
    "last_ex_date": "2026-09-30",
    "last_amount": 0.388,
    "next_ex_date": "2026-12-31",
@@ -1502,9 +1554,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 200.57,
+   "price": 204.29,
    "ttm_dividend": 7.12,
-   "ttm_yield": 3.55,
+   "ttm_yield": 3.49,
    "last_ex_date": "2026-11-18",
    "last_amount": 1.78,
    "next_ex_date": null,
@@ -1528,47 +1580,15 @@
    ]
   },
   {
-   "symbol": "SJM",
-   "name": "J.M. Smucker",
-   "name_kr": "J.M. 스머커",
-   "tier": "aristocrat",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 125.51,
-   "ttm_dividend": 4.44,
-   "ttm_yield": 3.54,
-   "last_ex_date": "2026-11-13",
-   "last_amount": 1.12,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2026-02-13",
-     "amount": 1.1
-    },
-    {
-     "ex_date": "2026-05-15",
-     "amount": 1.1
-    },
-    {
-     "ex_date": "2026-08-14",
-     "amount": 1.12
-    },
-    {
-     "ex_date": "2026-11-13",
-     "amount": 1.12
-    }
-   ]
-  },
-  {
    "symbol": "BF-B",
    "name": "Brown-Forman B",
    "name_kr": "브라운포맨 B",
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 27.36,
+   "price": 27.28,
    "ttm_dividend": 0.929,
-   "ttm_yield": 3.4,
+   "ttm_yield": 3.41,
    "last_ex_date": "2026-12-07",
    "last_amount": 0.236,
    "next_ex_date": null,
@@ -1598,9 +1618,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 61.51,
+   "price": 61.19,
    "ttm_dividend": 2.08,
-   "ttm_yield": 3.38,
+   "ttm_yield": 3.4,
    "last_ex_date": "2026-11-18",
    "last_amount": 0.52,
    "next_ex_date": null,
@@ -1630,9 +1650,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 99.47,
+   "price": 99.77,
    "ttm_dividend": 3.34,
-   "ttm_yield": 3.36,
+   "ttm_yield": 3.35,
    "last_ex_date": "2026-12-01",
    "last_amount": 0.84,
    "next_ex_date": null,
@@ -1652,6 +1672,38 @@
     {
      "ex_date": "2026-12-01",
      "amount": 0.84
+    }
+   ]
+  },
+  {
+   "symbol": "ED",
+   "name": "Consolidated Edison",
+   "name_kr": "콘솔리데이티드 에디슨",
+   "tier": "king",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 114.75,
+   "ttm_dividend": 3.552,
+   "ttm_yield": 3.1,
+   "last_ex_date": "2026-11-18",
+   "last_amount": 0.888,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-02-18",
+     "amount": 0.888
+    },
+    {
+     "ex_date": "2026-05-13",
+     "amount": 0.888
+    },
+    {
+     "ex_date": "2026-08-19",
+     "amount": 0.888
+    },
+    {
+     "ex_date": "2026-11-18",
+     "amount": 0.888
     }
    ]
   },
@@ -1688,34 +1740,34 @@
    ]
   },
   {
-   "symbol": "ED",
-   "name": "Consolidated Edison",
-   "name_kr": "콘솔리데이티드 에디슨",
-   "tier": "king",
+   "symbol": "MDT",
+   "name": "Medtronic",
+   "name_kr": "메드트로닉",
+   "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 114.96,
-   "ttm_dividend": 3.552,
+   "price": 92.7,
+   "ttm_dividend": 2.86,
    "ttm_yield": 3.09,
-   "last_ex_date": "2026-11-18",
-   "last_amount": 0.888,
-   "next_ex_date": null,
+   "last_ex_date": "2026-09-25",
+   "last_amount": 0.72,
+   "next_ex_date": "2026-12-23",
    "history": [
     {
-     "ex_date": "2026-02-18",
-     "amount": 0.888
+     "ex_date": "2025-12-26",
+     "amount": 0.71
     },
     {
-     "ex_date": "2026-05-13",
-     "amount": 0.888
+     "ex_date": "2026-03-27",
+     "amount": 0.71
     },
     {
-     "ex_date": "2026-08-19",
-     "amount": 0.888
+     "ex_date": "2026-06-26",
+     "amount": 0.72
     },
     {
-     "ex_date": "2026-11-18",
-     "amount": 0.888
+     "ex_date": "2026-09-25",
+     "amount": 0.72
     }
    ]
   },
@@ -1726,9 +1778,9 @@
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 29.6,
+   "price": 29.71,
    "ttm_dividend": 0.9116,
-   "ttm_yield": 3.08,
+   "ttm_yield": 3.07,
    "last_ex_date": "2026-12-15",
    "last_amount": 0.139,
    "next_ex_date": null,
@@ -1768,45 +1820,13 @@
    ]
   },
   {
-   "symbol": "MDT",
-   "name": "Medtronic",
-   "name_kr": "메드트로닉",
-   "tier": "aristocrat",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 93.21,
-   "ttm_dividend": 2.86,
-   "ttm_yield": 3.07,
-   "last_ex_date": "2026-09-25",
-   "last_amount": 0.72,
-   "next_ex_date": "2026-12-23",
-   "history": [
-    {
-     "ex_date": "2025-12-26",
-     "amount": 0.71
-    },
-    {
-     "ex_date": "2026-03-27",
-     "amount": 0.71
-    },
-    {
-     "ex_date": "2026-06-26",
-     "amount": 0.72
-    },
-    {
-     "ex_date": "2026-09-25",
-     "amount": 0.72
-    }
-   ]
-  },
-  {
    "symbol": "NEE",
    "name": "NextEra Energy",
    "name_kr": "넥스트에라 에너지",
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 82.24,
+   "price": 82.23,
    "ttm_dividend": 2.492,
    "ttm_yield": 3.03,
    "last_ex_date": "2026-11-27",
@@ -1832,15 +1852,47 @@
    ]
   },
   {
+   "symbol": "TGT",
+   "name": "Target",
+   "name_kr": "타깃",
+   "tier": "king",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 159.19,
+   "ttm_dividend": 4.6,
+   "ttm_yield": 2.89,
+   "last_ex_date": "2026-11-10",
+   "last_amount": 1.16,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-02-11",
+     "amount": 1.14
+    },
+    {
+     "ex_date": "2026-05-13",
+     "amount": 1.14
+    },
+    {
+     "ex_date": "2026-08-12",
+     "amount": 1.16
+    },
+    {
+     "ex_date": "2026-11-10",
+     "amount": 1.16
+    }
+   ]
+  },
+  {
    "symbol": "HD",
    "name": "Home Depot",
    "name_kr": "홈디포",
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 332.2,
+   "price": 327.56,
    "ttm_dividend": 9.32,
-   "ttm_yield": 2.81,
+   "ttm_yield": 2.85,
    "last_ex_date": "2026-12-03",
    "last_amount": 2.33,
    "next_ex_date": null,
@@ -1870,9 +1922,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 78.66,
+   "price": 77.07,
    "ttm_dividend": 2.18,
-   "ttm_yield": 2.77,
+   "ttm_yield": 2.83,
    "last_ex_date": "2026-10-02",
    "last_amount": 0.55,
    "next_ex_date": "2027-01-08",
@@ -1896,47 +1948,15 @@
    ]
   },
   {
-   "symbol": "TGT",
-   "name": "Target",
-   "name_kr": "타깃",
-   "tier": "king",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 166.83,
-   "ttm_dividend": 4.6,
-   "ttm_yield": 2.76,
-   "last_ex_date": "2026-11-10",
-   "last_amount": 1.16,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2026-02-11",
-     "amount": 1.14
-    },
-    {
-     "ex_date": "2026-05-13",
-     "amount": 1.14
-    },
-    {
-     "ex_date": "2026-08-12",
-     "amount": 1.16
-    },
-    {
-     "ex_date": "2026-11-10",
-     "amount": 1.16
-    }
-   ]
-  },
-  {
    "symbol": "XOM",
    "name": "Exxon Mobil",
    "name_kr": "엑슨모빌",
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 154.31,
+   "price": 155.9,
    "ttm_dividend": 4.16,
-   "ttm_yield": 2.7,
+   "ttm_yield": 2.67,
    "last_ex_date": "2026-11-16",
    "last_amount": 1.07,
    "next_ex_date": null,
@@ -1966,9 +1986,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 282.6,
+   "price": 281.54,
    "ttm_dividend": 7.51,
-   "ttm_yield": 2.66,
+   "ttm_yield": 2.67,
    "last_ex_date": "2026-12-01",
    "last_amount": 1.93,
    "next_ex_date": null,
@@ -1998,9 +2018,9 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 347.28,
+   "price": 348.73,
    "ttm_dividend": 9.17,
-   "ttm_yield": 2.64,
+   "ttm_yield": 2.63,
    "last_ex_date": "2026-12-07",
    "last_amount": 2.32,
    "next_ex_date": null,
@@ -2024,79 +2044,15 @@
    ]
   },
   {
-   "symbol": "ATO",
-   "name": "Atmos Energy",
-   "name_kr": "애트모스 에너지",
-   "tier": "aristocrat",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 162.99,
-   "ttm_dividend": 4.09,
-   "ttm_yield": 2.51,
-   "last_ex_date": "2026-11-23",
-   "last_amount": 1.09,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2026-02-23",
-     "amount": 1.0
-    },
-    {
-     "ex_date": "2026-05-26",
-     "amount": 1.0
-    },
-    {
-     "ex_date": "2026-08-24",
-     "amount": 1.0
-    },
-    {
-     "ex_date": "2026-11-23",
-     "amount": 1.09
-    }
-   ]
-  },
-  {
-   "symbol": "APD",
-   "name": "Air Products & Chemicals",
-   "name_kr": "에어프로덕츠",
-   "tier": "aristocrat",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 289.32,
-   "ttm_dividend": 7.22,
-   "ttm_yield": 2.5,
-   "last_ex_date": "2026-10-01",
-   "last_amount": 1.81,
-   "next_ex_date": "2027-01-04",
-   "history": [
-    {
-     "ex_date": "2026-01-02",
-     "amount": 1.79
-    },
-    {
-     "ex_date": "2026-04-01",
-     "amount": 1.81
-    },
-    {
-     "ex_date": "2026-07-01",
-     "amount": 1.81
-    },
-    {
-     "ex_date": "2026-10-01",
-     "amount": 1.81
-    }
-   ]
-  },
-  {
    "symbol": "PPG",
    "name": "PPG Industries",
    "name_kr": "PPG 인더스트리스",
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 115.92,
+   "price": 115.28,
    "ttm_dividend": 2.9,
-   "ttm_yield": 2.5,
+   "ttm_yield": 2.52,
    "last_ex_date": "2026-11-10",
    "last_amount": 0.74,
    "next_ex_date": null,
@@ -2126,9 +2082,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 174.28,
+   "price": 173.06,
    "ttm_dividend": 4.324,
-   "ttm_yield": 2.48,
+   "ttm_yield": 2.5,
    "last_ex_date": "2026-10-23",
    "last_amount": 1.089,
    "next_ex_date": null,
@@ -2152,98 +2108,66 @@
    ]
   },
   {
-   "symbol": "IBM",
-   "name": "IBM",
-   "name_kr": "IBM",
+   "symbol": "ATO",
+   "name": "Atmos Energy",
+   "name_kr": "애트모스 에너지",
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 276.58,
-   "ttm_dividend": 6.75,
-   "ttm_yield": 2.44,
-   "last_ex_date": "2026-11-10",
-   "last_amount": 1.69,
+   "price": 163.48,
+   "ttm_dividend": 4.09,
+   "ttm_yield": 2.5,
+   "last_ex_date": "2026-11-23",
+   "last_amount": 1.09,
    "next_ex_date": null,
    "history": [
     {
-     "ex_date": "2026-02-10",
-     "amount": 1.68
+     "ex_date": "2026-02-23",
+     "amount": 1.0
     },
     {
-     "ex_date": "2026-05-08",
-     "amount": 1.69
+     "ex_date": "2026-05-26",
+     "amount": 1.0
     },
     {
-     "ex_date": "2026-08-10",
-     "amount": 1.69
+     "ex_date": "2026-08-24",
+     "amount": 1.0
     },
     {
-     "ex_date": "2026-11-10",
-     "amount": 1.69
+     "ex_date": "2026-11-23",
+     "amount": 1.09
     }
    ]
   },
   {
-   "symbol": "ABBV",
-   "name": "AbbVie",
-   "name_kr": "애브비",
-   "tier": "king",
+   "symbol": "APD",
+   "name": "Air Products & Chemicals",
+   "name_kr": "에어프로덕츠",
+   "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 285.17,
-   "ttm_dividend": 6.92,
-   "ttm_yield": 2.43,
-   "last_ex_date": "2026-10-15",
-   "last_amount": 1.73,
-   "next_ex_date": "2027-01-15",
+   "price": 291.09,
+   "ttm_dividend": 7.22,
+   "ttm_yield": 2.48,
+   "last_ex_date": "2026-10-01",
+   "last_amount": 1.81,
+   "next_ex_date": "2027-01-04",
    "history": [
     {
-     "ex_date": "2026-01-16",
-     "amount": 1.73
+     "ex_date": "2026-01-02",
+     "amount": 1.79
     },
     {
-     "ex_date": "2026-04-15",
-     "amount": 1.73
+     "ex_date": "2026-04-01",
+     "amount": 1.81
     },
     {
-     "ex_date": "2026-07-15",
-     "amount": 1.73
+     "ex_date": "2026-07-01",
+     "amount": 1.81
     },
     {
-     "ex_date": "2026-10-15",
-     "amount": 1.73
-    }
-   ]
-  },
-  {
-   "symbol": "ABT",
-   "name": "Abbott Laboratories",
-   "name_kr": "애벗 래버러토리스",
-   "tier": "king",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 104.93,
-   "ttm_dividend": 2.52,
-   "ttm_yield": 2.4,
-   "last_ex_date": "2026-10-15",
-   "last_amount": 0.63,
-   "next_ex_date": "2027-01-15",
-   "history": [
-    {
-     "ex_date": "2026-01-15",
-     "amount": 0.63
-    },
-    {
-     "ex_date": "2026-04-15",
-     "amount": 0.63
-    },
-    {
-     "ex_date": "2026-07-15",
-     "amount": 0.63
-    },
-    {
-     "ex_date": "2026-10-15",
-     "amount": 0.63
+     "ex_date": "2026-10-01",
+     "amount": 1.81
     }
    ]
   },
@@ -2254,9 +2178,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 60.86,
+   "price": 60.45,
    "ttm_dividend": 1.46,
-   "ttm_yield": 2.4,
+   "ttm_yield": 2.42,
    "last_ex_date": "2026-10-30",
    "last_amount": 0.38,
    "next_ex_date": null,
@@ -2280,34 +2204,34 @@
    ]
   },
   {
-   "symbol": "ITW",
-   "name": "Illinois Tool Works",
-   "name_kr": "일리노이 툴 웍스",
+   "symbol": "ABBV",
+   "name": "AbbVie",
+   "name_kr": "애브비",
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 273.67,
-   "ttm_dividend": 6.55,
-   "ttm_yield": 2.39,
-   "last_ex_date": "2026-09-30",
-   "last_amount": 1.72,
-   "next_ex_date": "2026-12-31",
+   "price": 287.33,
+   "ttm_dividend": 6.92,
+   "ttm_yield": 2.41,
+   "last_ex_date": "2026-10-15",
+   "last_amount": 1.73,
+   "next_ex_date": "2027-01-15",
    "history": [
     {
-     "ex_date": "2025-12-31",
-     "amount": 1.61
+     "ex_date": "2026-01-16",
+     "amount": 1.73
     },
     {
-     "ex_date": "2026-03-31",
-     "amount": 1.61
+     "ex_date": "2026-04-15",
+     "amount": 1.73
     },
     {
-     "ex_date": "2026-06-30",
-     "amount": 1.61
+     "ex_date": "2026-07-15",
+     "amount": 1.73
     },
     {
-     "ex_date": "2026-09-30",
-     "amount": 1.72
+     "ex_date": "2026-10-15",
+     "amount": 1.73
     }
    ]
   },
@@ -2318,9 +2242,9 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 104.88,
+   "price": 103.44,
    "ttm_dividend": 2.49,
-   "ttm_yield": 2.37,
+   "ttm_yield": 2.41,
    "last_ex_date": "2026-11-13",
    "last_amount": 0.63,
    "next_ex_date": null,
@@ -2344,15 +2268,111 @@
    ]
   },
   {
+   "symbol": "IBM",
+   "name": "IBM",
+   "name_kr": "IBM",
+   "tier": "aristocrat",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 281.44,
+   "ttm_dividend": 6.75,
+   "ttm_yield": 2.4,
+   "last_ex_date": "2026-11-10",
+   "last_amount": 1.69,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-02-10",
+     "amount": 1.68
+    },
+    {
+     "ex_date": "2026-05-08",
+     "amount": 1.69
+    },
+    {
+     "ex_date": "2026-08-10",
+     "amount": 1.69
+    },
+    {
+     "ex_date": "2026-11-10",
+     "amount": 1.69
+    }
+   ]
+  },
+  {
+   "symbol": "ABT",
+   "name": "Abbott Laboratories",
+   "name_kr": "애벗 래버러토리스",
+   "tier": "king",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 105.55,
+   "ttm_dividend": 2.52,
+   "ttm_yield": 2.39,
+   "last_ex_date": "2026-10-15",
+   "last_amount": 0.63,
+   "next_ex_date": "2027-01-15",
+   "history": [
+    {
+     "ex_date": "2026-01-15",
+     "amount": 0.63
+    },
+    {
+     "ex_date": "2026-04-15",
+     "amount": 0.63
+    },
+    {
+     "ex_date": "2026-07-15",
+     "amount": 0.63
+    },
+    {
+     "ex_date": "2026-10-15",
+     "amount": 0.63
+    }
+   ]
+  },
+  {
+   "symbol": "ITW",
+   "name": "Illinois Tool Works",
+   "name_kr": "일리노이 툴 웍스",
+   "tier": "king",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 274.73,
+   "ttm_dividend": 6.55,
+   "ttm_yield": 2.38,
+   "last_ex_date": "2026-09-30",
+   "last_amount": 1.72,
+   "next_ex_date": "2026-12-31",
+   "history": [
+    {
+     "ex_date": "2025-12-31",
+     "amount": 1.61
+    },
+    {
+     "ex_date": "2026-03-31",
+     "amount": 1.61
+    },
+    {
+     "ex_date": "2026-06-30",
+     "amount": 1.61
+    },
+    {
+     "ex_date": "2026-09-30",
+     "amount": 1.72
+    }
+   ]
+  },
+  {
    "symbol": "LMT",
    "name": "Lockheed Martin",
    "name_kr": "록히드마틴",
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 601.16,
+   "price": 609.81,
    "ttm_dividend": 13.95,
-   "ttm_yield": 2.32,
+   "ttm_yield": 2.29,
    "last_ex_date": "2026-12-01",
    "last_amount": 3.6,
    "next_ex_date": null,
@@ -2376,47 +2396,15 @@
    ]
   },
   {
-   "symbol": "ERIE",
-   "name": "Erie Indemnity",
-   "name_kr": "이리 인뎀니티",
-   "tier": "aristocrat",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 255.04,
-   "ttm_dividend": 5.852,
-   "ttm_yield": 2.29,
-   "last_ex_date": "2026-10-05",
-   "last_amount": 1.463,
-   "next_ex_date": "2027-01-05",
-   "history": [
-    {
-     "ex_date": "2026-01-06",
-     "amount": 1.463
-    },
-    {
-     "ex_date": "2026-04-07",
-     "amount": 1.463
-    },
-    {
-     "ex_date": "2026-07-07",
-     "amount": 1.463
-    },
-    {
-     "ex_date": "2026-10-05",
-     "amount": 1.463
-    }
-   ]
-  },
-  {
    "symbol": "KO",
    "name": "Coca-Cola",
    "name_kr": "코카콜라",
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 93.38,
+   "price": 92.78,
    "ttm_dividend": 2.12,
-   "ttm_yield": 2.27,
+   "ttm_yield": 2.28,
    "last_ex_date": "2026-12-01",
    "last_amount": 0.53,
    "next_ex_date": null,
@@ -2440,15 +2428,47 @@
    ]
   },
   {
+   "symbol": "ERIE",
+   "name": "Erie Indemnity",
+   "name_kr": "이리 인뎀니티",
+   "tier": "aristocrat",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 256.55,
+   "ttm_dividend": 5.852,
+   "ttm_yield": 2.28,
+   "last_ex_date": "2026-10-05",
+   "last_amount": 1.463,
+   "next_ex_date": "2027-01-05",
+   "history": [
+    {
+     "ex_date": "2026-01-06",
+     "amount": 1.463
+    },
+    {
+     "ex_date": "2026-04-07",
+     "amount": 1.463
+    },
+    {
+     "ex_date": "2026-07-07",
+     "amount": 1.463
+    },
+    {
+     "ex_date": "2026-10-05",
+     "amount": 1.463
+    }
+   ]
+  },
+  {
    "symbol": "ADP",
    "name": "Automatic Data Processing",
    "name_kr": "ADP",
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 311.02,
+   "price": 307.76,
    "ttm_dividend": 7.0,
-   "ttm_yield": 2.25,
+   "ttm_yield": 2.27,
    "last_ex_date": "2026-12-11",
    "last_amount": 1.9,
    "next_ex_date": null,
@@ -2478,9 +2498,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 218.2,
+   "price": 215.68,
    "ttm_dividend": 4.9,
-   "ttm_yield": 2.25,
+   "ttm_yield": 2.27,
    "last_ex_date": "2026-10-21",
    "last_amount": 1.25,
    "next_ex_date": "2027-01-20",
@@ -2510,9 +2530,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 95.2,
+   "price": 94.53,
    "ttm_dividend": 2.11,
-   "ttm_yield": 2.22,
+   "ttm_yield": 2.23,
    "last_ex_date": "2026-10-20",
    "last_amount": 0.53,
    "next_ex_date": "2027-01-21",
@@ -2542,9 +2562,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 113.63,
+   "price": 113.91,
    "ttm_dividend": 2.44,
-   "ttm_yield": 2.15,
+   "ttm_yield": 2.14,
    "last_ex_date": "2026-11-18",
    "last_amount": 0.61,
    "next_ex_date": "2027-02-17",
@@ -2574,7 +2594,7 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 254.11,
+   "price": 254.43,
    "ttm_dividend": 5.32,
    "ttm_yield": 2.09,
    "last_ex_date": "2026-11-24",
@@ -2606,9 +2626,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 176.57,
+   "price": 177.13,
    "ttm_dividend": 3.69,
-   "ttm_yield": 2.09,
+   "ttm_yield": 2.08,
    "last_ex_date": "2026-09-23",
    "last_amount": 0.94,
    "next_ex_date": "2026-12-23",
@@ -2632,13 +2652,45 @@
    ]
   },
   {
+   "symbol": "BDX",
+   "name": "Becton Dickinson",
+   "name_kr": "벡톤디킨슨",
+   "tier": "king",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 207.25,
+   "ttm_dividend": 4.21,
+   "ttm_yield": 2.03,
+   "last_ex_date": "2026-12-10",
+   "last_amount": 1.06,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-03-10",
+     "amount": 1.05
+    },
+    {
+     "ex_date": "2026-06-09",
+     "amount": 1.05
+    },
+    {
+     "ex_date": "2026-09-09",
+     "amount": 1.05
+    },
+    {
+     "ex_date": "2026-12-10",
+     "amount": 1.06
+    }
+   ]
+  },
+  {
    "symbol": "DGRO",
    "name": "iShares Core Dividend Growth",
    "name_kr": "아이셰어즈 배당성장",
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 77.89,
+   "price": 78.13,
    "ttm_dividend": 1.576,
    "ttm_yield": 2.02,
    "last_ex_date": "2026-12-15",
@@ -2664,47 +2716,15 @@
    ]
   },
   {
-   "symbol": "BDX",
-   "name": "Becton Dickinson",
-   "name_kr": "벡톤디킨슨",
-   "tier": "king",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 207.93,
-   "ttm_dividend": 4.21,
-   "ttm_yield": 2.02,
-   "last_ex_date": "2026-12-10",
-   "last_amount": 1.06,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2026-03-10",
-     "amount": 1.05
-    },
-    {
-     "ex_date": "2026-06-09",
-     "amount": 1.05
-    },
-    {
-     "ex_date": "2026-09-09",
-     "amount": 1.05
-    },
-    {
-     "ex_date": "2026-12-10",
-     "amount": 1.06
-    }
-   ]
-  },
-  {
    "symbol": "NOBL",
    "name": "ProShares S&P 500 Dividend Aristocrats",
    "name_kr": "프로셰어즈 배당귀족",
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 58.29,
+   "price": 58.19,
    "ttm_dividend": 1.1735,
-   "ttm_yield": 2.01,
+   "ttm_yield": 2.02,
    "last_ex_date": "2026-09-23",
    "last_amount": 0.283,
    "next_ex_date": null,
@@ -2728,34 +2748,38 @@
    ]
   },
   {
-   "symbol": "ALB",
-   "name": "Albemarle",
-   "name_kr": "앨버말",
-   "tier": "aristocrat",
+   "symbol": "VIG",
+   "name": "Vanguard Dividend Appreciation",
+   "name_kr": "뱅가드 배당성장",
+   "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 81.28,
-   "ttm_dividend": 1.63,
-   "ttm_yield": 2.01,
-   "last_ex_date": "2026-12-18",
-   "last_amount": 0.41,
+   "price": 241.39,
+   "ttm_dividend": 4.715,
+   "ttm_yield": 1.95,
+   "last_ex_date": "2026-12-21",
+   "last_amount": 1.069,
    "next_ex_date": null,
    "history": [
     {
-     "ex_date": "2026-03-13",
-     "amount": 0.405
+     "ex_date": "2025-12-22",
+     "amount": 0.884
     },
     {
-     "ex_date": "2026-06-12",
-     "amount": 0.405
+     "ex_date": "2026-03-27",
+     "amount": 0.833
     },
     {
-     "ex_date": "2026-09-11",
-     "amount": 0.41
+     "ex_date": "2026-06-26",
+     "amount": 0.999
     },
     {
-     "ex_date": "2026-12-18",
-     "amount": 0.41
+     "ex_date": "2026-09-28",
+     "amount": 0.93
+    },
+    {
+     "ex_date": "2026-12-21",
+     "amount": 1.069
     }
    ]
   },
@@ -2766,9 +2790,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 52.16,
+   "price": 51.45,
    "ttm_dividend": 1.0,
-   "ttm_yield": 1.92,
+   "ttm_yield": 1.94,
    "last_ex_date": "2026-10-28",
    "last_amount": 0.26,
    "next_ex_date": null,
@@ -2792,15 +2816,47 @@
    ]
   },
   {
+   "symbol": "ALB",
+   "name": "Albemarle",
+   "name_kr": "앨버말",
+   "tier": "aristocrat",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 84.24,
+   "ttm_dividend": 1.63,
+   "ttm_yield": 1.93,
+   "last_ex_date": "2026-12-18",
+   "last_amount": 0.41,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-03-13",
+     "amount": 0.405
+    },
+    {
+     "ex_date": "2026-06-12",
+     "amount": 0.405
+    },
+    {
+     "ex_date": "2026-09-11",
+     "amount": 0.41
+    },
+    {
+     "ex_date": "2026-12-18",
+     "amount": 0.41
+    }
+   ]
+  },
+  {
    "symbol": "CHRW",
    "name": "C.H. Robinson Worldwide",
    "name_kr": "C.H. 로빈슨",
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 143.14,
+   "price": 144.15,
    "ttm_dividend": 2.53,
-   "ttm_yield": 1.77,
+   "ttm_yield": 1.76,
    "last_ex_date": "2026-12-04",
    "last_amount": 0.64,
    "next_ex_date": null,
@@ -2830,9 +2886,9 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 157.88,
+   "price": 158.55,
    "ttm_dividend": 2.729,
-   "ttm_yield": 1.73,
+   "ttm_yield": 1.72,
    "last_ex_date": "2026-09-18",
    "last_amount": 0.887,
    "next_ex_date": null,
@@ -2852,45 +2908,13 @@
    ]
   },
   {
-   "symbol": "GD",
-   "name": "General Dynamics",
-   "name_kr": "제너럴 다이내믹스",
-   "tier": "aristocrat",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 367.42,
-   "ttm_dividend": 6.27,
-   "ttm_yield": 1.71,
-   "last_ex_date": "2026-10-09",
-   "last_amount": 1.59,
-   "next_ex_date": "2027-01-15",
-   "history": [
-    {
-     "ex_date": "2026-01-16",
-     "amount": 1.5
-    },
-    {
-     "ex_date": "2026-04-10",
-     "amount": 1.59
-    },
-    {
-     "ex_date": "2026-07-02",
-     "amount": 1.59
-    },
-    {
-     "ex_date": "2026-10-09",
-     "amount": 1.59
-    }
-   ]
-  },
-  {
    "symbol": "MMM",
    "name": "3M",
    "name_kr": "쓰리엠",
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 185.43,
+   "price": 185.23,
    "ttm_dividend": 3.12,
    "ttm_yield": 1.68,
    "last_ex_date": "2026-11-13",
@@ -2916,34 +2940,34 @@
    ]
   },
   {
-   "symbol": "PNR",
-   "name": "Pentair",
-   "name_kr": "펜테어",
-   "tier": "king",
+   "symbol": "GD",
+   "name": "General Dynamics",
+   "name_kr": "제너럴 다이내믹스",
+   "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 64.69,
-   "ttm_dividend": 1.08,
+   "price": 374.88,
+   "ttm_dividend": 6.27,
    "ttm_yield": 1.67,
-   "last_ex_date": "2026-10-23",
-   "last_amount": 0.27,
-   "next_ex_date": "2027-01-22",
+   "last_ex_date": "2026-10-09",
+   "last_amount": 1.59,
+   "next_ex_date": "2027-01-15",
    "history": [
     {
-     "ex_date": "2026-01-23",
-     "amount": 0.27
+     "ex_date": "2026-01-16",
+     "amount": 1.5
     },
     {
-     "ex_date": "2026-04-17",
-     "amount": 0.27
+     "ex_date": "2026-04-10",
+     "amount": 1.59
     },
     {
-     "ex_date": "2026-07-24",
-     "amount": 0.27
+     "ex_date": "2026-07-02",
+     "amount": 1.59
     },
     {
-     "ex_date": "2026-10-23",
-     "amount": 0.27
+     "ex_date": "2026-10-09",
+     "amount": 1.59
     }
    ]
   },
@@ -2954,9 +2978,9 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 120.46,
+   "price": 120.98,
    "ttm_dividend": 2.0,
-   "ttm_yield": 1.66,
+   "ttm_yield": 1.65,
    "last_ex_date": "2026-10-09",
    "last_amount": 0.5,
    "next_ex_date": "2027-01-08",
@@ -2980,34 +3004,34 @@
    ]
   },
   {
-   "symbol": "VIG",
-   "name": "Vanguard Dividend Appreciation",
-   "name_kr": "뱅가드 배당성장",
-   "tier": null,
+   "symbol": "PNR",
+   "name": "Pentair",
+   "name_kr": "펜테어",
+   "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 241.9,
-   "ttm_dividend": 3.646,
-   "ttm_yield": 1.51,
-   "last_ex_date": "2026-09-28",
-   "last_amount": 0.93,
-   "next_ex_date": null,
+   "price": 65.63,
+   "ttm_dividend": 1.08,
+   "ttm_yield": 1.65,
+   "last_ex_date": "2026-10-23",
+   "last_amount": 0.27,
+   "next_ex_date": "2027-01-22",
    "history": [
     {
-     "ex_date": "2025-12-22",
-     "amount": 0.884
+     "ex_date": "2026-01-23",
+     "amount": 0.27
     },
     {
-     "ex_date": "2026-03-27",
-     "amount": 0.833
+     "ex_date": "2026-04-17",
+     "amount": 0.27
     },
     {
-     "ex_date": "2026-06-26",
-     "amount": 0.999
+     "ex_date": "2026-07-24",
+     "amount": 0.27
     },
     {
-     "ex_date": "2026-09-28",
-     "amount": 0.93
+     "ex_date": "2026-10-23",
+     "amount": 0.27
     }
    ]
   },
@@ -3018,7 +3042,7 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 303.49,
+   "price": 302.8,
    "ttm_dividend": 4.58,
    "ttm_yield": 1.51,
    "last_ex_date": "2026-11-30",
@@ -3050,7 +3074,7 @@
    "tier": null,
    "frequency": "monthly",
    "frequency_kr": "월배당",
-   "price": 495.34,
+   "price": 497.38,
    "ttm_dividend": 7.249,
    "ttm_yield": 1.46,
    "last_ex_date": "2026-12-18",
@@ -3114,7 +3138,7 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 162.52,
+   "price": 162.6,
    "ttm_dividend": 2.26,
    "ttm_yield": 1.39,
    "last_ex_date": "2026-11-13",
@@ -3146,9 +3170,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 494.15,
+   "price": 500.5,
    "ttm_dividend": 6.4,
-   "ttm_yield": 1.3,
+   "ttm_yield": 1.28,
    "last_ex_date": "2026-12-03",
    "last_amount": 1.6,
    "next_ex_date": null,
@@ -3178,9 +3202,9 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 355.06,
+   "price": 358.04,
    "ttm_dividend": 4.078,
-   "ttm_yield": 1.15,
+   "ttm_yield": 1.14,
    "last_ex_date": "2026-12-10",
    "last_amount": 1.06,
    "next_ex_date": "2027-03-11",
@@ -3210,9 +3234,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 354.56,
+   "price": 355.37,
    "ttm_dividend": 4.03,
-   "ttm_yield": 1.14,
+   "ttm_yield": 1.13,
    "last_ex_date": "2026-12-11",
    "last_amount": 1.02,
    "next_ex_date": null,
@@ -3242,7 +3266,7 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 110.41,
+   "price": 110.34,
    "ttm_dividend": 1.232,
    "ttm_yield": 1.12,
    "last_ex_date": "2026-11-13",
@@ -3268,15 +3292,35 @@
    ]
   },
   {
+   "symbol": "KVUE",
+   "name": "Kenvue",
+   "name_kr": "켄뷰",
+   "tier": "king",
+   "frequency": "annual",
+   "frequency_kr": "연배당",
+   "price": 19.31,
+   "ttm_dividend": 0.21,
+   "ttm_yield": 1.09,
+   "last_ex_date": "2026-09-21",
+   "last_amount": 0.21,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-09-21",
+     "amount": 0.21
+    }
+   ]
+  },
+  {
    "symbol": "CAT",
    "name": "Caterpillar",
    "name_kr": "캐터필러",
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 571.11,
+   "price": 581.44,
    "ttm_dividend": 6.28,
-   "ttm_yield": 1.1,
+   "ttm_yield": 1.08,
    "last_ex_date": "2026-10-26",
    "last_amount": 1.63,
    "next_ex_date": "2027-01-22",
@@ -3300,35 +3344,15 @@
    ]
   },
   {
-   "symbol": "KVUE",
-   "name": "Kenvue",
-   "name_kr": "켄뷰",
-   "tier": "king",
-   "frequency": "annual",
-   "frequency_kr": "연배당",
-   "price": 19.31,
-   "ttm_dividend": 0.21,
-   "ttm_yield": 1.09,
-   "last_ex_date": "2026-09-21",
-   "last_amount": 0.21,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2026-09-21",
-     "amount": 0.21
-    }
-   ]
-  },
-  {
    "symbol": "NDSN",
    "name": "Nordson",
    "name_kr": "노드슨",
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 324.57,
+   "price": 328.12,
    "ttm_dividend": 3.52,
-   "ttm_yield": 1.08,
+   "ttm_yield": 1.07,
    "last_ex_date": "2026-12-17",
    "last_amount": 0.94,
    "next_ex_date": null,
@@ -3358,9 +3382,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 198.11,
+   "price": 197.36,
    "ttm_dividend": 2.09,
-   "ttm_yield": 1.05,
+   "ttm_yield": 1.06,
    "last_ex_date": "2026-11-30",
    "last_amount": 0.525,
    "next_ex_date": null,
@@ -3390,7 +3414,7 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 302.02,
+   "price": 303.39,
    "ttm_dividend": 3.02,
    "ttm_yield": 1.0,
    "last_ex_date": "2026-12-15",
@@ -3422,7 +3446,7 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 340.77,
+   "price": 339.68,
    "ttm_dividend": 3.2,
    "ttm_yield": 0.94,
    "last_ex_date": "2026-11-13",
@@ -3454,7 +3478,7 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 72.68,
+   "price": 72.81,
    "ttm_dividend": 0.675,
    "ttm_yield": 0.93,
    "last_ex_date": "2026-11-04",
@@ -3486,9 +3510,9 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 224.49,
+   "price": 223.06,
    "ttm_dividend": 1.94,
-   "ttm_yield": 0.86,
+   "ttm_yield": 0.87,
    "last_ex_date": "2026-11-13",
    "last_amount": 0.52,
    "next_ex_date": null,
@@ -3518,7 +3542,7 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 266.66,
+   "price": 265.7,
    "ttm_dividend": 2.24,
    "ttm_yield": 0.84,
    "last_ex_date": "2026-09-30",
@@ -3544,90 +3568,38 @@
    ]
   },
   {
-   "symbol": "MSFT",
-   "name": "Microsoft",
-   "name_kr": "마이크로소프트",
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "name_kr": "브로드컴",
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 452.15,
-   "ttm_dividend": 3.71,
-   "ttm_yield": 0.82,
-   "last_ex_date": "2026-11-19",
-   "last_amount": 0.98,
-   "next_ex_date": "2027-02-18",
+   "price": 399.79,
+   "ttm_dividend": 3.32,
+   "ttm_yield": 0.83,
+   "last_ex_date": "2026-12-21",
+   "last_amount": 0.72,
+   "next_ex_date": "2026-12-21",
    "history": [
     {
-     "ex_date": "2026-02-19",
-     "amount": 0.91
+     "ex_date": "2025-12-22",
+     "amount": 0.65
     },
     {
-     "ex_date": "2026-05-21",
-     "amount": 0.91
+     "ex_date": "2026-03-23",
+     "amount": 0.65
     },
     {
-     "ex_date": "2026-08-20",
-     "amount": 0.91
+     "ex_date": "2026-06-22",
+     "amount": 0.65
     },
     {
-     "ex_date": "2026-11-19",
-     "amount": 0.98
-    }
-   ]
-  },
-  {
-   "symbol": "SPGI",
-   "name": "S&P Global",
-   "name_kr": "S&P 글로벌",
-   "tier": "king",
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 461.33,
-   "ttm_dividend": 3.7754,
-   "ttm_yield": 0.82,
-   "last_ex_date": "2026-11-25",
-   "last_amount": 0.97,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2026-02-25",
-     "amount": 0.9177
+     "ex_date": "2026-09-21",
+     "amount": 0.65
     },
     {
-     "ex_date": "2026-05-29",
-     "amount": 0.9177
-    },
-    {
-     "ex_date": "2026-08-26",
-     "amount": 0.97
-    },
-    {
-     "ex_date": "2026-11-25",
-     "amount": 0.97
-    }
-   ]
-  },
-  {
-   "symbol": "EXPD",
-   "name": "Expeditors International",
-   "name_kr": "익스피다이터스",
-   "tier": "aristocrat",
-   "frequency": "semiannual",
-   "frequency_kr": "반기배당",
-   "price": 199.45,
-   "ttm_dividend": 1.62,
-   "ttm_yield": 0.81,
-   "last_ex_date": "2026-12-01",
-   "last_amount": 0.81,
-   "next_ex_date": null,
-   "history": [
-    {
-     "ex_date": "2026-06-01",
-     "amount": 0.81
-    },
-    {
-     "ex_date": "2026-12-01",
-     "amount": 0.81
+     "ex_date": "2026-12-21",
+     "amount": 0.72
     }
    ]
   },
@@ -3638,9 +3610,9 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 121.78,
+   "price": 121.66,
    "ttm_dividend": 0.992,
-   "ttm_yield": 0.81,
+   "ttm_yield": 0.82,
    "last_ex_date": "2026-12-11",
    "last_amount": 0.248,
    "next_ex_date": null,
@@ -3664,15 +3636,71 @@
    ]
   },
   {
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "name_kr": "마이크로소프트",
+   "tier": null,
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 458.76,
+   "ttm_dividend": 3.71,
+   "ttm_yield": 0.81,
+   "last_ex_date": "2026-11-19",
+   "last_amount": 0.98,
+   "next_ex_date": "2027-02-18",
+   "history": [
+    {
+     "ex_date": "2026-02-19",
+     "amount": 0.91
+    },
+    {
+     "ex_date": "2026-05-21",
+     "amount": 0.91
+    },
+    {
+     "ex_date": "2026-08-20",
+     "amount": 0.91
+    },
+    {
+     "ex_date": "2026-11-19",
+     "amount": 0.98
+    }
+   ]
+  },
+  {
+   "symbol": "EXPD",
+   "name": "Expeditors International",
+   "name_kr": "익스피다이터스",
+   "tier": "aristocrat",
+   "frequency": "semiannual",
+   "frequency_kr": "반기배당",
+   "price": 199.27,
+   "ttm_dividend": 1.62,
+   "ttm_yield": 0.81,
+   "last_ex_date": "2026-12-01",
+   "last_amount": 0.81,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-06-01",
+     "amount": 0.81
+    },
+    {
+     "ex_date": "2026-12-01",
+     "amount": 0.81
+    }
+   ]
+  },
+  {
    "symbol": "ROP",
    "name": "Roper Technologies",
    "name_kr": "로퍼 테크놀로지스",
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 455.39,
+   "price": 450.68,
    "ttm_dividend": 3.64,
-   "ttm_yield": 0.8,
+   "ttm_yield": 0.81,
    "last_ex_date": "2026-10-02",
    "last_amount": 0.91,
    "next_ex_date": "2027-01-04",
@@ -3696,15 +3724,47 @@
    ]
   },
   {
+   "symbol": "SPGI",
+   "name": "S&P Global",
+   "name_kr": "S&P 글로벌",
+   "tier": "king",
+   "frequency": "quarterly",
+   "frequency_kr": "분기배당",
+   "price": 465.43,
+   "ttm_dividend": 3.7754,
+   "ttm_yield": 0.81,
+   "last_ex_date": "2026-11-25",
+   "last_amount": 0.97,
+   "next_ex_date": null,
+   "history": [
+    {
+     "ex_date": "2026-02-25",
+     "amount": 0.9177
+    },
+    {
+     "ex_date": "2026-05-29",
+     "amount": 0.9177
+    },
+    {
+     "ex_date": "2026-08-26",
+     "amount": 0.97
+    },
+    {
+     "ex_date": "2026-11-25",
+     "amount": 0.97
+    }
+   ]
+  },
+  {
    "symbol": "CAH",
    "name": "Cardinal Health",
    "name_kr": "카디널헬스",
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 268.2,
+   "price": 270.18,
    "ttm_dividend": 2.054,
-   "ttm_yield": 0.77,
+   "ttm_yield": 0.76,
    "last_ex_date": "2026-10-01",
    "last_amount": 0.516,
    "next_ex_date": "2027-01-04",
@@ -3734,7 +3794,7 @@
    "tier": "king",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 1427.24,
+   "price": 1421.31,
    "ttm_dividend": 9.73,
    "ttm_yield": 0.68,
    "last_ex_date": "2026-11-09",
@@ -3760,47 +3820,15 @@
    ]
   },
   {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "name_kr": "브로드컴",
-   "tier": null,
-   "frequency": "quarterly",
-   "frequency_kr": "분기배당",
-   "price": 391.05,
-   "ttm_dividend": 2.6,
-   "ttm_yield": 0.66,
-   "last_ex_date": "2026-09-21",
-   "last_amount": 0.65,
-   "next_ex_date": "2026-12-21",
-   "history": [
-    {
-     "ex_date": "2025-12-22",
-     "amount": 0.65
-    },
-    {
-     "ex_date": "2026-03-23",
-     "amount": 0.65
-    },
-    {
-     "ex_date": "2026-06-22",
-     "amount": 0.65
-    },
-    {
-     "ex_date": "2026-09-21",
-     "amount": 0.65
-    }
-   ]
-  },
-  {
    "symbol": "ASML",
    "name": "ASML Holding",
    "name_kr": "ASML",
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 1434.43,
+   "price": 1408.56,
    "ttm_dividend": 9.294,
-   "ttm_yield": 0.65,
+   "ttm_yield": 0.66,
    "last_ex_date": "2026-10-27",
    "last_amount": 2.096,
    "next_ex_date": null,
@@ -3830,7 +3858,7 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 141.22,
+   "price": 141.44,
    "ttm_dividend": 0.76,
    "ttm_yield": 0.54,
    "last_ex_date": "2026-12-02",
@@ -3862,9 +3890,9 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 337.76,
+   "price": 342.01,
    "ttm_dividend": 1.07,
-   "ttm_yield": 0.32,
+   "ttm_yield": 0.31,
    "last_ex_date": "2026-11-12",
    "last_amount": 0.27,
    "next_ex_date": null,
@@ -3894,9 +3922,9 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 282.49,
+   "price": 290.16,
    "ttm_dividend": 0.87,
-   "ttm_yield": 0.31,
+   "ttm_yield": 0.3,
    "last_ex_date": "2026-12-07",
    "last_amount": 0.22,
    "next_ex_date": null,
@@ -3926,9 +3954,9 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 278.61,
+   "price": 285.87,
    "ttm_dividend": 0.87,
-   "ttm_yield": 0.31,
+   "ttm_yield": 0.3,
    "last_ex_date": "2026-12-07",
    "last_amount": 0.22,
    "next_ex_date": null,
@@ -3958,7 +3986,7 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 712.46,
+   "price": 722.49,
    "ttm_dividend": 2.1,
    "ttm_yield": 0.29,
    "last_ex_date": "2026-12-14",
@@ -3990,7 +4018,7 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 817.66,
+   "price": 822.17,
    "ttm_dividend": 2.0,
    "ttm_yield": 0.24,
    "last_ex_date": "2026-10-27",
@@ -4022,7 +4050,7 @@
    "tier": "aristocrat",
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 376.83,
+   "price": 377.83,
    "ttm_dividend": 0.92,
    "ttm_yield": 0.24,
    "last_ex_date": "2026-11-10",
@@ -4054,7 +4082,7 @@
    "tier": null,
    "frequency": "quarterly",
    "frequency_kr": "분기배당",
-   "price": 806.37,
+   "price": 800.0,
    "ttm_dividend": 0.565,
    "ttm_yield": 0.07,
    "last_ex_date": "2026-10-14",
